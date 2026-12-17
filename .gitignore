@@ -1,0 +1,32 @@
+# Entornos
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+
+# Compilados C++
+build/
+*.exe
+*.o
+*.obj
+
+# Datos crudos pesados
+**/datos/crudos/
+*.tif
+*.tiff
+*.jp2
+*.nc
+*.grd
+*.zip
+
+# QGIS / ArcGIS temporales
+*.qgz~
+*.aux.xml
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
